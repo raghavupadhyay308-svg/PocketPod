@@ -5,7 +5,7 @@ Kotlin · Jetpack Compose · Media3 (ExoPlayer + MediaSession) · MediaStore · 
 ## Status (read first)
 Authored without an Android SDK. **Not compiled or run.** Reviewed by hand and syntax-parsed only. Expect a handful of compile errors on first sync; fix them, then follow the device checklist below.
 
-## Build & run (macOS, Infinix Note 12 Pro 5G)
+## Build & run (macOS, Any Android Phone)
 1. Android Studio (latest stable) -> Open this folder -> let Gradle sync.
 2. Phone: tap Build number 7x -> Developer options -> USB debugging; connect, accept the prompt.
 3. Run the `app` configuration. Allow media + notification permissions.
